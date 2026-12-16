@@ -120,7 +120,7 @@ export function ScreenshotContextPanel({ isRecording }: { isRecording: boolean }
         </div>
 
         {screenshots.length > 0 && (
-          <ul className="mt-3 space-y-2">
+          <ul className="mt-3 space-y-2 max-h-80 overflow-y-auto custom-scrollbar pr-1">
             {screenshots.map(shot => (
               <li key={shot.id} className="bg-surface border border-gray-200 rounded-md p-2">
                 <div className="flex items-start gap-2">
